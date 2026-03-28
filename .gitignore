@@ -1,0 +1,49 @@
+# ----------------------
+# Python basics
+# ----------------------
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ----------------------
+# Virtual Environment
+# ----------------------
+.venv/
+venv/
+env/
+
+# ----------------------
+# Environment variables
+# ----------------------
+.env
+
+# ----------------------
+# VS Code
+# ----------------------
+.vscode/
+
+# ----------------------
+# Database files
+# ----------------------
+*.db
+*.sqlite3
+
+# ----------------------
+# ADK / Project artifacts
+# ----------------------
+.adk/artifacts/
+personal_assistant/.adk/artifacts/
+personal_assistant/.adk/session.db
+
+# ----------------------
+# Logs & temp files
+# ----------------------
+*.log
+*.tmp
+*.temp
+
+# ----------------------
+# OS files
+# ----------------------
+.DS_Store
+Thumbs.db
