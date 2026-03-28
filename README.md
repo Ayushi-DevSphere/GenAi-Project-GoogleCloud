@@ -45,7 +45,7 @@ ai-agents-adk/
 ### 1️⃣ Clone the repository
 
 ```
-git clone https://github.com/YOUR_USERNAME/personal-ai-assistant.git
+git clone https://github.com/Ayushi-DevSphere/personal-ai-assistant.git
 cd personal-ai-assistant
 ```
 
@@ -54,7 +54,7 @@ cd personal-ai-assistant
 ### 2️⃣ Install dependencies
 
 ```
-pip install -r requirements.txt
+
 ```
 
 ---
